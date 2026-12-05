@@ -242,8 +242,8 @@
   - ⭐ **815** · Last updated: `2025-08-02` · `Kotlin` · `GPL-3.0`
 - **[LibreSudoku](https://github.com/kaajjo/LibreSudoku)** : LibreSudoku - Sudoku app for android built with Kotlin + Jetpack Compose + Material3.
   - ⭐ **751** · Last updated: `2026-10-23` · `Kotlin` · `GPL-3.0`
- **[friendly Sudoku:strategy hints]( https://github.com/dr-l-home/dr-l-home.github.io.git)** : friendly Sudoku:strategy hints - Sudoku app built with Flutter for Android.
-  - ⭐ **751** · Last updated: `2026-11-23` · `Dart / Flutter` 
+- **[friendly Sudoku:strategy hints]( https://github.com/dr-l-home/dr-l-home.github.io.git)** : friendly Sudoku:strategy hints - Sudoku app built with Flutter for Android.
+  - ⭐ **51** · Last updated: `2026-11-23` · `Dart / Flutter` 
 - **[Simon Tatham's Puzzles](https://github.com/chrisboyle/sgtpuzzles)** : Android port of Simon Tatham's Puzzles.
   - ⭐ **750** · Last updated: `2025-10-21` · `C / SDL` · `MIT`
 - **[Tetris Android](https://github.com/sandwwraith/tetris)** : Classic block puzzle game built with Kotlin and custom Android Views.
